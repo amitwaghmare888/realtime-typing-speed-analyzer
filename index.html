@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Typer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚡ Speed Typer</h1>
+            <div class="timer" id="timer">0s</div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <span class="label">WPM</span>
+                <span class="value" id="wpm">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">Accuracy</span>
+                <span class="value" id="accuracy">100%</span>
+            </div>
+        </div>
+
+        <div class="quote-display" id="quote-display">
+            </div>
+
+        <textarea id="quote-input" class="quote-input" autofocus></textarea>
+        
+        <button id="restart-btn" onclick="renderNewQuote()">⟳ Restart Test</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
